@@ -1,0 +1,22 @@
+{
+  "itemGroup.compressedblock": "压缩方块",
+  "item.compressedblock.end_star": "末地之星",
+
+  "block.compressedblock.compressed_iron_1x": "1重压缩铁块",
+  "block.compressedblock.compressed_iron_2x": "2重压缩铁块",
+  "block.compressedblock.compressed_iron_3x": "3重压缩铁块",
+  "block.compressedblock.compressed_iron_4x": "4重压缩铁块",
+  "block.compressedblock.compressed_iron_5x": "5重压缩铁块",
+
+  "block.compressedblock.compressed_gold_1x": "1重压缩金块",
+  "block.compressedblock.compressed_gold_2x": "2重压缩金块",
+  "block.compressedblock.compressed_gold_3x": "3重压缩金块",
+  "block.compressedblock.compressed_gold_4x": "4重压缩金块",
+  "block.compressedblock.compressed_gold_5x": "5重压缩金块",
+
+  "block.compressedblock.compressed_diamond_1x": "1重压缩钻石块",
+  "block.compressedblock.compressed_diamond_2x": "2重压缩钻石块",
+  "block.compressedblock.compressed_diamond_3x": "3重压缩钻石块",
+  "block.compressedblock.compressed_diamond_4x": "4重压缩钻石块",
+  "block.compressedblock.compressed_diamond_5x": "5重压缩钻石块"
+}

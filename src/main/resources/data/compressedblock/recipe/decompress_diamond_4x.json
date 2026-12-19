@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "compressedblock:compressed_diamond_4x"
+    }
+  ],
+  "result": {
+    "id": "compressedblock:compressed_diamond_3x",
+    "count": 9
+  }
+}

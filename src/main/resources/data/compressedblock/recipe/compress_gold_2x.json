@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "compressedblock:compressed_gold_1x"
+    }
+  },
+  "result": {
+    "id": "compressedblock:compressed_gold_2x",
+    "count": 1
+  }
+}

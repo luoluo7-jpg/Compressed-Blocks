@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "compressedblock:compressed_iron_3x"
+    }
+  ],
+  "result": {
+    "id": "compressedblock:compressed_iron_2x",
+    "count": 9
+  }
+}

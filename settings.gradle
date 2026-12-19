@@ -1,0 +1,23 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+// 本机访问 maven.neoforged.net 超时，统一将 NeoForge 官方仓库重写到可访问的 ForgeCDN 镜像。
+// 同时覆盖 ModDevGradle 在项目求值时通过 RepositoriesPlugin 添加的仓库。
+gradle.beforeProject { project ->
+    project.repositories.configureEach { repo ->
+        if (repo instanceof org.gradle.api.artifacts.repositories.MavenArtifactRepository) {
+            def repoUrl = repo.url.toString()
+            if (repoUrl.contains('maven.neoforged.net')) {
+                repo.url = repoUrl.replace('maven.neoforged.net', 'neoforged.forgecdn.net')
+            }
+        }
+    }
+}

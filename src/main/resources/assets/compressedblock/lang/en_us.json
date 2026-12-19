@@ -1,0 +1,22 @@
+{
+  "itemGroup.compressedblock": "Compressed Blocks",
+  "item.compressedblock.end_star": "End Star",
+
+  "block.compressedblock.compressed_iron_1x": "1x Compressed Iron Block",
+  "block.compressedblock.compressed_iron_2x": "2x Compressed Iron Block",
+  "block.compressedblock.compressed_iron_3x": "3x Compressed Iron Block",
+  "block.compressedblock.compressed_iron_4x": "4x Compressed Iron Block",
+  "block.compressedblock.compressed_iron_5x": "5x Compressed Iron Block",
+
+  "block.compressedblock.compressed_gold_1x": "1x Compressed Gold Block",
+  "block.compressedblock.compressed_gold_2x": "2x Compressed Gold Block",
+  "block.compressedblock.compressed_gold_3x": "3x Compressed Gold Block",
+  "block.compressedblock.compressed_gold_4x": "4x Compressed Gold Block",
+  "block.compressedblock.compressed_gold_5x": "5x Compressed Gold Block",
+
+  "block.compressedblock.compressed_diamond_1x": "1x Compressed Diamond Block",
+  "block.compressedblock.compressed_diamond_2x": "2x Compressed Diamond Block",
+  "block.compressedblock.compressed_diamond_3x": "3x Compressed Diamond Block",
+  "block.compressedblock.compressed_diamond_4x": "4x Compressed Diamond Block",
+  "block.compressedblock.compressed_diamond_5x": "5x Compressed Diamond Block"
+}

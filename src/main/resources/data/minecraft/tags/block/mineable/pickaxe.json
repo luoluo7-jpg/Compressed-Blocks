@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "compressedblock:compressed_iron_1x",
+    "compressedblock:compressed_iron_2x",
+    "compressedblock:compressed_iron_3x",
+    "compressedblock:compressed_iron_4x",
+    "compressedblock:compressed_iron_5x",
+    "compressedblock:compressed_gold_1x",
+    "compressedblock:compressed_gold_2x",
+    "compressedblock:compressed_gold_3x",
+    "compressedblock:compressed_gold_4x",
+    "compressedblock:compressed_gold_5x",
+    "compressedblock:compressed_diamond_1x",
+    "compressedblock:compressed_diamond_2x",
+    "compressedblock:compressed_diamond_3x",
+    "compressedblock:compressed_diamond_4x",
+    "compressedblock:compressed_diamond_5x"
+  ]
+}

@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="LGPL-3.0-only"
+
+[[mods]]
+modId="compressedblock"
+version="1.0.0"
+displayName="Compressed Blocks"
+description='''
+Compressed Blocks adds 15 compressed blocks (iron, gold and diamond, 1x to 5x),
+an End Star item dropped by the Ender Dragon, and a dedicated creative tab.
+'''
+
+[[dependencies.compressedblock]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.compressedblock]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
